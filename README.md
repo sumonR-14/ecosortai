@@ -2,7 +2,7 @@
 
 **An AI-driven, gamified assistant that identifies electronic waste from a photo and shows how to dispose of it safely.**
 
-> Live demo: _add the Streamlit link here after deployment_
+> Live demo: https://ecosortai-ai.streamlit.app
 
 Most people don't know where or how to dispose of broken electronics, so e-waste ends up in ordinary trash. EcoSortAI lets a user photograph an item, identifies it with a deep-learning model, explains how to recycle it, and rewards correct disposal with points and badges.
 
